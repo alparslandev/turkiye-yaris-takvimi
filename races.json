@@ -1,50 +1,8 @@
 {
- "generated_at": "2026-11-01T13:16:42Z",
+ "generated_at": "2026-12-02T02:14:20Z",
  "source": "https://yarisradari.com",
  "license": "CC BY 4.0",
  "races": [
-  {
-   "slug": "bodrun-ultra-maratonu",
-   "name": "BODRUN Ultra",
-   "start_date": "2026-02-15",
-   "end_date": "2026-02-15",
-   "page_url": "https://yarisradari.com/yaris/bodrun-ultra-maratonu",
-   "distances_km": [
-    60.0,
-    34.0,
-    22.0,
-    10.0,
-    5.0
-   ]
-  },
-  {
-   "slug": "iznik-ultra-maratonu",
-   "name": "İznik Ultra Maratonu",
-   "start_date": "2026-04-10",
-   "end_date": "2026-04-12",
-   "page_url": "https://yarisradari.com/yaris/iznik-ultra-maratonu",
-   "distances_km": [
-    165.1,
-    88.1,
-    76.6,
-    49.0,
-    24.5,
-    14.0,
-    5.0
-   ]
-  },
-  {
-   "slug": "salomon-cesme-yari-maratonu",
-   "name": "Salomon Çeşme Yarı Maratonu",
-   "start_date": "2026-05-09",
-   "end_date": "2026-05-10",
-   "page_url": "https://yarisradari.com/yaris/salomon-cesme-yari-maratonu",
-   "distances_km": [
-    21.1,
-    10.0,
-    5.0
-   ]
-  },
   {
    "slug": "efeler-yolu-ultra-trail",
    "name": "Efeler Yolu Ultra-Trail",
@@ -83,16 +41,6 @@
    ]
   },
   {
-   "slug": "evden-bi-kosu-iznik",
-   "name": "Evden Bi Koşu İznik",
-   "start_date": "2026-07-26",
-   "end_date": "2026-07-26",
-   "page_url": "https://yarisradari.com/yaris/evden-bi-kosu-iznik",
-   "distances_km": [
-    10.0
-   ]
-  },
-  {
    "slug": "hyrox-istanbul",
    "name": "HYROX Istanbul",
    "start_date": "2026-08-01",
@@ -124,20 +72,6 @@
    "page_url": "https://yarisradari.com/yaris/korfez-10k-kiraz-kosusu-ve-spor-festivali",
    "distances_km": [
     10.0
-   ]
-  },
-  {
-   "slug": "borealys-mont-tremblant-by-utmb",
-   "name": "Boréalys Mont-Tremblant by UTMB",
-   "start_date": "2026-08-14",
-   "end_date": "2026-08-16",
-   "page_url": "https://yarisradari.com/yaris/borealys-mont-tremblant-by-utmb",
-   "distances_km": [
-    81.0,
-    46.4,
-    26.6,
-    14.5,
-    5.8
    ]
   },
   {
@@ -243,21 +177,6 @@
    ]
   },
   {
-   "slug": "hoka-utmb-mont-blanc",
-   "name": "HOKA UTMB Mont-Blanc",
-   "start_date": "2026-08-24",
-   "end_date": "2026-08-30",
-   "page_url": "https://yarisradari.com/yaris/hoka-utmb-mont-blanc",
-   "distances_km": [
-    174.0,
-    145.0,
-    101.0,
-    60.0,
-    40.0,
-    15.0
-   ]
-  },
-  {
    "slug": "kocaeli-ultra-trail",
    "name": "Kocaeli Ultra Trail",
    "start_date": "2026-08-29",
@@ -306,16 +225,6 @@
    ]
   },
   {
-   "slug": "sydney-maratonu",
-   "name": "Sydney Maratonu",
-   "start_date": "2026-08-30",
-   "end_date": "2026-08-30",
-   "page_url": "https://yarisradari.com/yaris/sydney-maratonu",
-   "distances_km": [
-    42.0
-   ]
-  },
-  {
    "slug": "izmir-kurtulus-oryantiring-gunleri",
    "name": "İzmir Kurtuluş Oryantiring Günleri",
    "start_date": "2026-09-03",
@@ -338,14 +247,6 @@
    ]
   },
   {
-   "slug": "hybrid-track-race",
-   "name": "Hybrid Track Race",
-   "start_date": "2026-09-06",
-   "end_date": "2026-09-06",
-   "page_url": "https://yarisradari.com/yaris/hybrid-track-race",
-   "distances_km": []
-  },
-  {
    "slug": "ismail-akcay-kosusu",
    "name": "İsmail Akçay Koşusu",
    "start_date": "2026-09-06",
@@ -353,18 +254,6 @@
    "page_url": "https://yarisradari.com/yaris/ismail-akcay-kosusu",
    "distances_km": [
     10.0
-   ]
-  },
-  {
-   "slug": "summer-run-istanbul",
-   "name": "Summer Run İstanbul",
-   "start_date": "2026-09-06",
-   "end_date": "2026-09-06",
-   "page_url": "https://yarisradari.com/yaris/summer-run-istanbul",
-   "distances_km": [
-    21.0975,
-    10.0,
-    5.0
    ]
   },
   {
@@ -416,29 +305,6 @@
    "page_url": "https://yarisradari.com/yaris/14-uluslararasi-9-eylul-izmir-yari-maratonu",
    "distances_km": [
     21.0
-   ]
-  },
-  {
-   "slug": "ayvalik-yari-maratonu",
-   "name": "Ayvalık Yarı Maratonu",
-   "start_date": "2026-09-13",
-   "end_date": "2026-09-13",
-   "page_url": "https://yarisradari.com/yaris/ayvalik-yari-maratonu",
-   "distances_km": [
-    21.0,
-    10.0,
-    5.0
-   ]
-  },
-  {
-   "slug": "summer-run-bozcaada",
-   "name": "Summer Run Bozcaada",
-   "start_date": "2026-09-13",
-   "end_date": "2026-09-13",
-   "page_url": "https://yarisradari.com/yaris/summer-run-bozcaada",
-   "distances_km": [
-    10.0,
-    5.0
    ]
   },
   {
@@ -625,28 +491,6 @@
    ]
   },
   {
-   "slug": "berlin-maratonu",
-   "name": "Berlin Maratonu",
-   "start_date": "2026-09-27",
-   "end_date": "2026-09-27",
-   "page_url": "https://yarisradari.com/yaris/berlin-maratonu",
-   "distances_km": [
-    42.0
-   ]
-  },
-  {
-   "slug": "buyukada-yari-maratonu",
-   "name": "Decathlon Büyükada Yarı Maratonu 2026",
-   "start_date": "2026-09-27",
-   "end_date": "2026-09-27",
-   "page_url": "https://yarisradari.com/yaris/buyukada-yari-maratonu",
-   "distances_km": [
-    21.0,
-    10.0,
-    5.0
-   ]
-  },
-  {
    "slug": "duzce-efteni-duatlonu",
    "name": "Düzce Efteni Duatlonu",
    "start_date": "2026-09-27",
@@ -798,16 +642,6 @@
    ]
   },
   {
-   "slug": "istanbul-u-kosuyorum-avrupa-etabi-yenikapi",
-   "name": "İstanbul’u Koşuyorum Avrupa Etabı – Yenikapı",
-   "start_date": "2026-10-04",
-   "end_date": "2026-10-04",
-   "page_url": "https://yarisradari.com/yaris/istanbul-u-kosuyorum-avrupa-etabi-yenikapi",
-   "distances_km": [
-    10.0
-   ]
-  },
-  {
    "slug": "hyrox-boston",
    "name": "HYROX Boston",
    "start_date": "2026-10-08",
@@ -888,27 +722,6 @@
    "page_url": "https://yarisradari.com/yaris/10-uluslararasi-adana-lezzet-festivali-3-lezzet-kosusu",
    "distances_km": [
     11.0
-   ]
-  },
-  {
-   "slug": "anadolu-yari-maratonu",
-   "name": "Anadolu Yarı Maratonu",
-   "start_date": "2026-10-11",
-   "end_date": null,
-   "page_url": "https://yarisradari.com/yaris/anadolu-yari-maratonu",
-   "distances_km": [
-    21.0,
-    10.0
-   ]
-  },
-  {
-   "slug": "chicago-maratonu",
-   "name": "Chicago Maratonu",
-   "start_date": "2026-10-11",
-   "end_date": "2026-10-11",
-   "page_url": "https://yarisradari.com/yaris/chicago-maratonu",
-   "distances_km": [
-    42.0
    ]
   },
   {
@@ -1095,16 +908,6 @@
    ]
   },
   {
-   "slug": "bosphorun-quarter-marathon-bebek",
-   "name": "Bosphorun Quarter Marathon Bebek",
-   "start_date": "2026-10-18",
-   "end_date": "2026-10-18",
-   "page_url": "https://yarisradari.com/yaris/bosphorun-quarter-marathon-bebek",
-   "distances_km": [
-    10.5
-   ]
-  },
-  {
    "slug": "gelibolu-maratonu",
    "name": "Gelibolu Maratonu",
    "start_date": "2026-10-18",
@@ -1125,17 +928,6 @@
    "page_url": "https://yarisradari.com/yaris/tarsus-yari-maratonu",
    "distances_km": [
     21.0
-   ]
-  },
-  {
-   "slug": "uluslararasi-corlu-yari-maratonu",
-   "name": "Uluslararası Çorlu Yarı Maratonu",
-   "start_date": "2026-10-18",
-   "end_date": "2026-10-18",
-   "page_url": "https://yarisradari.com/yaris/uluslararasi-corlu-yari-maratonu",
-   "distances_km": [
-    21.0,
-    10.0
    ]
   },
   {
@@ -1247,48 +1039,6 @@
    "distances_km": []
   },
   {
-   "slug": "frankfurt-maratonu",
-   "name": "Frankfurt Maratonu",
-   "start_date": "2026-10-25",
-   "end_date": "2026-10-25",
-   "page_url": "https://yarisradari.com/yaris/frankfurt-maratonu",
-   "distances_km": [
-    42.0
-   ]
-  },
-  {
-   "slug": "ironman-70-3-agadir",
-   "name": "IRONMAN 70.3 Agadir",
-   "start_date": "2026-10-25",
-   "end_date": "2026-10-25",
-   "page_url": "https://yarisradari.com/yaris/ironman-70-3-agadir",
-   "distances_km": [
-    113.1
-   ]
-  },
-  {
-   "slug": "ironman-70-3-costa-navarino-peloponnese-greece",
-   "name": "IRONMAN 70.3 Costa Navarino, Peloponnese, Greece",
-   "start_date": "2026-10-25",
-   "end_date": "2026-10-25",
-   "page_url": "https://yarisradari.com/yaris/ironman-70-3-costa-navarino-peloponnese-greece",
-   "distances_km": [
-    113.1
-   ]
-  },
-  {
-   "slug": "lykos-yari-maratonu-ve-cumhuriyet-halk-kosusu",
-   "name": "Lykos Yarı Maratonu",
-   "start_date": "2026-10-25",
-   "end_date": "2026-10-25",
-   "page_url": "https://yarisradari.com/yaris/lykos-yari-maratonu-ve-cumhuriyet-halk-kosusu",
-   "distances_km": [
-    21.1,
-    10.1,
-    5.6
-   ]
-  },
-  {
    "slug": "veloturk-gran-fondo-cesme",
    "name": "Veloturk Gran Fondo Çeşme",
    "start_date": "2026-10-25",
@@ -1390,19 +1140,6 @@
    ]
   },
   {
-   "slug": "kullamannen-by-utmb",
-   "name": "Kullamannen by UTMB",
-   "start_date": "2026-10-30",
-   "end_date": "2026-10-31",
-   "page_url": "https://yarisradari.com/yaris/kullamannen-by-utmb",
-   "distances_km": [
-    173.0,
-    108.0,
-    53.0,
-    22.0
-   ]
-  },
-  {
    "slug": "mallorca-by-utmb",
    "name": "Mallorca by UTMB®",
    "start_date": "2026-10-30",
@@ -1413,18 +1150,6 @@
     104.0,
     56.0,
     26.0
-   ]
-  },
-  {
-   "slug": "fethiye-ultra",
-   "name": "8. Fethiye Ultra",
-   "start_date": "2026-10-31",
-   "end_date": "2026-10-31",
-   "page_url": "https://yarisradari.com/yaris/fethiye-ultra",
-   "distances_km": [
-    50.0,
-    25.0,
-    10.0
    ]
   },
   {
@@ -1501,17 +1226,6 @@
    ]
   },
   {
-   "slug": "istanbul-maratonu",
-   "name": "İstanbul Maratonu",
-   "start_date": "2026-11-01",
-   "end_date": "2026-11-01",
-   "page_url": "https://yarisradari.com/yaris/istanbul-maratonu",
-   "distances_km": [
-    42.0,
-    15.5
-   ]
-  },
-  {
    "slug": "new-york-maratonu",
    "name": "New York Maratonu",
    "start_date": "2026-11-01",
@@ -1558,16 +1272,6 @@
    ]
   },
   {
-   "slug": "ironman-florida",
-   "name": "IRONMAN Florida",
-   "start_date": "2026-11-07",
-   "end_date": "2026-11-07",
-   "page_url": "https://yarisradari.com/yaris/ironman-florida",
-   "distances_km": [
-    226.3
-   ]
-  },
-  {
    "slug": "istanbul-5-days",
    "name": "İstanbul 5 Days",
    "start_date": "2026-11-07",
@@ -1588,13 +1292,14 @@
    ]
   },
   {
-   "slug": "ata-dan-ana-ya-saygi-kosusu",
-   "name": "Ata'dan Ana'ya Saygı Koşusu",
+   "slug": "3-geleneksel-ekinoks-kosusu",
+   "name": "3. Geleneksel Ekinoks Koşusu",
    "start_date": "2026-11-08",
    "end_date": "2026-11-08",
-   "page_url": "https://yarisradari.com/yaris/ata-dan-ana-ya-saygi-kosusu",
+   "page_url": "https://yarisradari.com/yaris/3-geleneksel-ekinoks-kosusu",
    "distances_km": [
-    4.0
+    12.0,
+    6.0
    ]
   },
   {
@@ -1626,12 +1331,12 @@
    "end_date": "2026-11-08",
    "page_url": "https://yarisradari.com/yaris/fethiye-likyari-maratonu",
    "distances_km": [
-    800.0,
     21.0,
     10.0,
     3.0,
     2.0,
-    1.2
+    1.2,
+    0.8
    ]
   },
   {
@@ -1640,16 +1345,6 @@
    "start_date": "2026-11-08",
    "end_date": "2026-11-08",
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-campeche",
-   "distances_km": [
-    113.1
-   ]
-  },
-  {
-   "slug": "ironman-70-3-melbourne",
-   "name": "IRONMAN 70.3 Melbourne",
-   "start_date": "2026-11-08",
-   "end_date": "2026-11-08",
-   "page_url": "https://yarisradari.com/yaris/ironman-70-3-melbourne",
    "distances_km": [
     113.1
    ]
@@ -1729,40 +1424,12 @@
    ]
   },
   {
-   "slug": "antalya-canyon-ultra",
-   "name": "Antalya Canyon Ultra",
-   "start_date": "2026-11-14",
-   "end_date": "2026-11-15",
-   "page_url": "https://yarisradari.com/yaris/antalya-canyon-ultra",
-   "distances_km": [
-    70.0,
-    45.0,
-    36.3,
-    22.0,
-    13.0,
-    7.0
-   ]
-  },
-  {
    "slug": "hyrox-cairo",
    "name": "HYROX Cairo",
    "start_date": "2026-11-14",
    "end_date": "2026-11-15",
    "page_url": "https://yarisradari.com/yaris/hyrox-cairo",
    "distances_km": [
-    8.0
-   ]
-  },
-  {
-   "slug": "latmos-ultra",
-   "name": "Latmos Ultra Maratonu",
-   "start_date": "2026-11-14",
-   "end_date": "2026-11-14",
-   "page_url": "https://yarisradari.com/yaris/latmos-ultra",
-   "distances_km": [
-    45.0,
-    26.0,
-    17.0,
     8.0
    ]
   },
@@ -1860,21 +1527,6 @@
    ]
   },
   {
-   "slug": "patagonia-bariloche-by-utmb",
-   "name": "Patagonia BARILOCHE by UTMB",
-   "start_date": "2026-11-18",
-   "end_date": "2026-11-22",
-   "page_url": "https://yarisradari.com/yaris/patagonia-bariloche-by-utmb",
-   "distances_km": [
-    131.0,
-    88.0,
-    57.5,
-    35.0,
-    22.0,
-    12.7
-   ]
-  },
-  {
    "slug": "catalkaya-ultra-trail",
    "name": "Çatalkaya Ultra",
    "start_date": "2026-11-20",
@@ -1921,6 +1573,14 @@
    ]
   },
   {
+   "slug": "hybrid-track-race",
+   "name": "Hybrid Track Race",
+   "start_date": "2026-11-21",
+   "end_date": "2026-11-21",
+   "page_url": "https://yarisradari.com/yaris/hybrid-track-race",
+   "distances_km": []
+  },
+  {
    "slug": "hyrox-rio-de-janeiro",
    "name": "HYROX Rio de Janeiro",
    "start_date": "2026-11-21",
@@ -1928,26 +1588,6 @@
    "page_url": "https://yarisradari.com/yaris/hyrox-rio-de-janeiro",
    "distances_km": [
     8.0
-   ]
-  },
-  {
-   "slug": "ironman-70-3-langkawi",
-   "name": "IRONMAN 70.3 Langkawi",
-   "start_date": "2026-11-21",
-   "end_date": "2026-11-21",
-   "page_url": "https://yarisradari.com/yaris/ironman-70-3-langkawi",
-   "distances_km": [
-    113.1
-   ]
-  },
-  {
-   "slug": "ironman-malaysia",
-   "name": "IRONMAN Malaysia",
-   "start_date": "2026-11-21",
-   "end_date": "2026-11-21",
-   "page_url": "https://yarisradari.com/yaris/ironman-malaysia",
-   "distances_km": [
-    226.3
    ]
   },
   {
@@ -1996,16 +1636,6 @@
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-mossel-bay",
    "distances_km": [
     113.1
-   ]
-  },
-  {
-   "slug": "ironman-cozumel",
-   "name": "IRONMAN Cozumel",
-   "start_date": "2026-11-22",
-   "end_date": "2026-11-22",
-   "page_url": "https://yarisradari.com/yaris/ironman-cozumel",
-   "distances_km": [
-    226.3
    ]
   },
   {
@@ -2126,6 +1756,14 @@
    ]
   },
   {
+   "slug": "buyukcekmece-sahil-efor-kupasi-kosu-yarismasi",
+   "name": "Büyükçekmece Sahil Efor Kupası Koşu Yarışması",
+   "start_date": "2026-11-29",
+   "end_date": "2026-11-29",
+   "page_url": "https://yarisradari.com/yaris/buyukcekmece-sahil-efor-kupasi-kosu-yarismasi",
+   "distances_km": []
+  },
+  {
    "slug": "ekinoks-kosusu-antalya",
    "name": "Ekinoks Koşusu - Antalya",
    "start_date": "2026-11-29",
@@ -2232,7 +1870,8 @@
    "end_date": "2026-12-06",
    "page_url": "https://yarisradari.com/yaris/gobeklitepe-yari-maratonu",
    "distances_km": [
-    21.0975
+    21.0,
+    10.0
    ]
   },
   {
@@ -2446,7 +2085,10 @@
    "start_date": "2026-12-19",
    "end_date": "2026-12-19",
    "page_url": "https://yarisradari.com/yaris/runnight-aydos",
-   "distances_km": []
+   "distances_km": [
+    8.0,
+    4.0
+   ]
   },
   {
    "slug": "dust-night-run-ii",
@@ -2457,6 +2099,22 @@
    "distances_km": [
     5.0
    ]
+  },
+  {
+   "slug": "en-uzun-gece-kosu-etkinligi",
+   "name": "En Uzun Gece Koşu Etkinliği",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-21",
+   "page_url": "https://yarisradari.com/yaris/en-uzun-gece-kosu-etkinligi",
+   "distances_km": []
+  },
+  {
+   "slug": "20-sehit-astegmen-kubilay-yol-kosusu",
+   "name": "20. Şehit Asteğmen Kubilay Yol Koşusu",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-23",
+   "page_url": "https://yarisradari.com/yaris/20-sehit-astegmen-kubilay-yol-kosusu",
+   "distances_km": []
   },
   {
    "slug": "antalya-ultra",
@@ -2471,18 +2129,6 @@
     12.0,
     5.0,
     0.5
-   ]
-  },
-  {
-   "slug": "run-to-stars-winter",
-   "name": "Run to Stars Winter",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-26",
-   "page_url": "https://yarisradari.com/yaris/run-to-stars-winter",
-   "distances_km": [
-    9.0,
-    7.0,
-    3.0
    ]
   },
   {
@@ -2524,22 +2170,9 @@
    "page_url": "https://yarisradari.com/yaris/vietnam-highlands-trail-by-utmb",
    "distances_km": [
     101.5,
-    56.4,
-    24.1,
-    11.3
-   ]
-  },
-  {
-   "slug": "sandras-adventure-trail",
-   "name": "Sandras Adventure Trail",
-   "start_date": "2027-01-08",
-   "end_date": "2027-01-10",
-   "page_url": "https://yarisradari.com/yaris/sandras-adventure-trail",
-   "distances_km": [
-    79.6,
-    49.9,
-    25.5,
-    4.7
+    54.6,
+    22.2,
+    10.6
    ]
   },
   {
@@ -2566,6 +2199,19 @@
    ]
   },
   {
+   "slug": "sandras-adventure-trail",
+   "name": "Sandras Adventure Trail",
+   "start_date": "2027-01-10",
+   "end_date": "2027-04-11",
+   "page_url": "https://yarisradari.com/yaris/sandras-adventure-trail",
+   "distances_km": [
+    79.6,
+    49.9,
+    25.5,
+    4.7
+   ]
+  },
+  {
    "slug": "hyrox-noida",
    "name": "HYROX Noida",
    "start_date": "2027-01-15",
@@ -2584,6 +2230,18 @@
    "distances_km": [
     5.0,
     1.5
+   ]
+  },
+  {
+   "slug": "run-to-stars-winter",
+   "name": "Run to Stars Winter",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "page_url": "https://yarisradari.com/yaris/run-to-stars-winter",
+   "distances_km": [
+    9.0,
+    7.0,
+    3.0
    ]
   },
   {
@@ -2621,10 +2279,10 @@
    "end_date": "2027-01-24",
    "page_url": "https://yarisradari.com/yaris/arc-of-attrition-by-utmb",
    "distances_km": [
-    174.0,
-    82.7,
-    49.4,
-    22.1
+    174.4,
+    83.8,
+    47.3,
+    24.4
    ]
   },
   {
@@ -2672,6 +2330,7 @@
    "end_date": "2027-01-30",
    "page_url": "https://yarisradari.com/yaris/kas-ultra-maratonu",
    "distances_km": [
+    50.0,
     45.0,
     30.0,
     15.0,
@@ -2722,11 +2381,23 @@
   {
    "slug": "hyrox-bilbao",
    "name": "HYROX Bilbao",
-   "start_date": "2027-02-06",
+   "start_date": "2027-02-05",
    "end_date": "2027-02-07",
    "page_url": "https://yarisradari.com/yaris/hyrox-bilbao",
    "distances_km": [
     8.0
+   ]
+  },
+  {
+   "slug": "st-paul-trail-run",
+   "name": "ST Paul Trail Run",
+   "start_date": "2027-02-05",
+   "end_date": "2027-02-06",
+   "page_url": "https://yarisradari.com/yaris/st-paul-trail-run",
+   "distances_km": [
+    51.0,
+    22.0,
+    14.0
    ]
   },
   {
@@ -2737,18 +2408,6 @@
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-muscat",
    "distances_km": [
     113.1
-   ]
-  },
-  {
-   "slug": "st-paul-trail-run",
-   "name": "ST Paul Trail Run",
-   "start_date": "2027-02-06",
-   "end_date": "2027-02-06",
-   "page_url": "https://yarisradari.com/yaris/st-paul-trail-run",
-   "distances_km": [
-    51.0,
-    22.0,
-    14.0
    ]
   },
   {
@@ -2792,6 +2451,14 @@
    ]
   },
   {
+   "slug": "turkiye-acik-su-yuzme-kis-sampiyonasi-14",
+   "name": "Türkiye Açık Su Yüzme Kış Şampiyonası (+14)",
+   "start_date": "2027-02-11",
+   "end_date": "2027-02-14",
+   "page_url": "https://yarisradari.com/yaris/turkiye-acik-su-yuzme-kis-sampiyonasi-14",
+   "distances_km": []
+  },
+  {
    "slug": "hyrox-basel",
    "name": "HYROX Basel",
    "start_date": "2027-02-12",
@@ -2799,6 +2466,20 @@
    "page_url": "https://yarisradari.com/yaris/hyrox-basel",
    "distances_km": [
     8.0
+   ]
+  },
+  {
+   "slug": "bodrun-ultra-maratonu",
+   "name": "BODRUN Ultra",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-13",
+   "page_url": "https://yarisradari.com/yaris/bodrun-ultra-maratonu",
+   "distances_km": [
+    60.0,
+    34.0,
+    22.0,
+    10.0,
+    5.0
    ]
   },
   {
@@ -2828,7 +2509,7 @@
   {
    "slug": "hyrox-cancun",
    "name": "HYROX Cancun",
-   "start_date": "2027-02-19",
+   "start_date": "2027-02-18",
    "end_date": "2027-02-21",
    "page_url": "https://yarisradari.com/yaris/hyrox-cancun",
    "distances_km": [
@@ -2887,7 +2568,9 @@
     60.0,
     40.0,
     20.0,
-    10.0
+    12.0,
+    10.0,
+    6.0
    ]
   },
   {
@@ -2939,6 +2622,26 @@
    ]
   },
   {
+   "slug": "hyrox-hanoi",
+   "name": "HYROX Hanoi",
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-07",
+   "page_url": "https://yarisradari.com/yaris/hyrox-hanoi",
+   "distances_km": [
+    8.0
+   ]
+  },
+  {
+   "slug": "hyrox-santiago",
+   "name": "HYROX Santiago",
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-06",
+   "page_url": "https://yarisradari.com/yaris/hyrox-santiago",
+   "distances_km": [
+    8.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-new-zealand",
    "name": "IRONMAN 70.3 New Zealand",
    "start_date": "2027-03-06",
@@ -2956,6 +2659,16 @@
    "page_url": "https://yarisradari.com/yaris/ironman-new-zealand",
    "distances_km": [
     226.3
+   ]
+  },
+  {
+   "slug": "ironman-70-3-monterrey",
+   "name": "IRONMAN 70.3 Monterrey",
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-07",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-monterrey",
+   "distances_km": [
+    113.1
    ]
   },
   {
@@ -3007,6 +2720,14 @@
    "distances_km": [
     8.0
    ]
+  },
+  {
+   "slug": "14-mart-tip-bayrami-kosusu-nobel-longevity",
+   "name": "14 Mart Tıp Bayramı Koşusu Nobel Longevity",
+   "start_date": "2027-03-14",
+   "end_date": "2027-03-14",
+   "page_url": "https://yarisradari.com/yaris/14-mart-tip-bayrami-kosusu-nobel-longevity",
+   "distances_km": []
   },
   {
    "slug": "ironman-70-3-dallas-little-elm",
@@ -3148,6 +2869,16 @@
    ]
   },
   {
+   "slug": "ironman-70-3-ha-long-bay",
+   "name": "IRONMAN 70.3 Ha Long Bay",
+   "start_date": "2027-03-21",
+   "end_date": "2027-03-21",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-ha-long-bay",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
    "slug": "nbl-tip-kosusu",
    "name": "NBL Tıp Koşusu",
    "start_date": "2027-03-21",
@@ -3159,21 +2890,32 @@
    ]
   },
   {
-   "slug": "hyrox-copenhagen",
-   "name": "HYROX Copenhagen",
-   "start_date": "2027-03-25",
-   "end_date": "2027-03-28",
-   "page_url": "https://yarisradari.com/yaris/hyrox-copenhagen",
+   "slug": "seul-maratonu",
+   "name": "Seul Maratonu",
+   "start_date": "2027-03-21",
+   "end_date": "2027-03-21",
+   "page_url": "https://yarisradari.com/yaris/seul-maratonu",
    "distances_km": [
-    8.0
+    42.0,
+    10.0
    ]
   },
   {
    "slug": "hyrox-cape-town",
    "name": "HYROX Cape Town",
-   "start_date": "2027-03-26",
+   "start_date": "2027-03-25",
    "end_date": "2027-03-28",
    "page_url": "https://yarisradari.com/yaris/hyrox-cape-town",
+   "distances_km": [
+    8.0
+   ]
+  },
+  {
+   "slug": "hyrox-copenhagen",
+   "name": "HYROX Copenhagen",
+   "start_date": "2027-03-25",
+   "end_date": "2027-03-28",
+   "page_url": "https://yarisradari.com/yaris/hyrox-copenhagen",
    "distances_km": [
     8.0
    ]
@@ -3235,6 +2977,14 @@
     12.0,
     6.6
    ]
+  },
+  {
+   "slug": "turk-ocaklari-yol-kosusu",
+   "name": "Türk Ocakları Yol Koşusu",
+   "start_date": "2027-03-28",
+   "end_date": "2027-03-28",
+   "page_url": "https://yarisradari.com/yaris/turk-ocaklari-yol-kosusu",
+   "distances_km": []
   },
   {
    "slug": "hyrox-brisbane",
@@ -3376,6 +3126,16 @@
    ]
   },
   {
+   "slug": "paris-maratonu",
+   "name": "Paris Maratonu",
+   "start_date": "2027-04-04",
+   "end_date": "2027-04-11",
+   "page_url": "https://yarisradari.com/yaris/paris-maratonu",
+   "distances_km": [
+    42.0
+   ]
+  },
+  {
    "slug": "runtalya",
    "name": "Runtalya",
    "start_date": "2027-04-04",
@@ -3467,11 +3227,42 @@
    "distances_km": []
   },
   {
+   "slug": "koyumdeki-kosu",
+   "name": "Köyümdeki Koşu",
+   "start_date": "2027-04-10",
+   "end_date": "2027-04-10",
+   "page_url": "https://yarisradari.com/yaris/koyumdeki-kosu",
+   "distances_km": [
+    15.0,
+    6.0
+   ]
+  },
+  {
    "slug": "masterlar-turkiye-sampiyonasi",
    "name": "Masterlar Türkiye Şampiyonası",
    "start_date": "2027-04-10",
    "end_date": "2027-04-11",
    "page_url": "https://yarisradari.com/yaris/masterlar-turkiye-sampiyonasi",
+   "distances_km": []
+  },
+  {
+   "slug": "2-uluslararasi-arslantepe-yari-maratonu",
+   "name": "2. Uluslararası Arslantepe Yarı Maratonu",
+   "start_date": "2027-04-11",
+   "end_date": "2027-04-11",
+   "page_url": "https://yarisradari.com/yaris/2-uluslararasi-arslantepe-yari-maratonu",
+   "distances_km": [
+    21.0,
+    10.0,
+    4.2
+   ]
+  },
+  {
+   "slug": "bosphorun-quarter-marathon-caddebostan",
+   "name": "Bosphorun Quarter Marathon – Caddebostan",
+   "start_date": "2027-04-11",
+   "end_date": "2027-04-11",
+   "page_url": "https://yarisradari.com/yaris/bosphorun-quarter-marathon-caddebostan",
    "distances_km": []
   },
   {
@@ -3502,16 +3293,6 @@
    "page_url": "https://yarisradari.com/yaris/ironman-penghu",
    "distances_km": [
     226.3
-   ]
-  },
-  {
-   "slug": "paris-maratonu",
-   "name": "Paris Maratonu",
-   "start_date": "2027-04-11",
-   "end_date": "2027-04-11",
-   "page_url": "https://yarisradari.com/yaris/paris-maratonu",
-   "distances_km": [
-    42.0
    ]
   },
   {
@@ -3563,6 +3344,21 @@
    ]
   },
   {
+   "slug": "ultra-trail-mogan-by-utmb",
+   "name": "Ultra-Trail Mogan by UTMB®",
+   "start_date": "2027-04-16",
+   "end_date": "2027-04-18",
+   "page_url": "https://yarisradari.com/yaris/ultra-trail-mogan-by-utmb",
+   "distances_km": [
+    96.0,
+    67.0,
+    52.0,
+    36.0,
+    23.0,
+    10.0
+   ]
+  },
+  {
    "slug": "intersport-mezopotamya-trail-run",
    "name": "Intersport Mezopotamya Trail Run",
    "start_date": "2027-04-17",
@@ -3576,15 +3372,19 @@
    ]
   },
   {
-   "slug": "2-uluslararasi-arslantepe-yari-maratonu",
-   "name": "2. Uluslararası Arslantepe Yarı Maratonu",
-   "start_date": "2027-04-18",
-   "end_date": "2027-04-18",
-   "page_url": "https://yarisradari.com/yaris/2-uluslararasi-arslantepe-yari-maratonu",
+   "slug": "iznik-ultra-maratonu",
+   "name": "İznik Ultra Maratonu",
+   "start_date": "2027-04-17",
+   "end_date": "2027-04-17",
+   "page_url": "https://yarisradari.com/yaris/iznik-ultra-maratonu",
    "distances_km": [
-    21.0,
-    10.0,
-    4.2
+    165.1,
+    88.1,
+    76.6,
+    49.0,
+    24.5,
+    14.0,
+    5.0
    ]
   },
   {
@@ -3624,18 +3424,8 @@
    "end_date": "2027-04-18",
    "page_url": "https://yarisradari.com/yaris/istanbul-yari-maratonu",
    "distances_km": [
-    21.0975
-   ]
-  },
-  {
-   "slug": "marmarun",
-   "name": "MarmaRun",
-   "start_date": "2027-04-18",
-   "end_date": "2027-04-18",
-   "page_url": "https://yarisradari.com/yaris/marmarun",
-   "distances_km": [
-    10.0,
-    5.0
+    21.0975,
+    10.0
    ]
   },
   {
@@ -3685,7 +3475,7 @@
   },
   {
    "slug": "the-canyons-endurance-runs-by-utmb",
-   "name": "The Canyons Endurance Runs™ by UTMB®",
+   "name": "HOKA Canyons Endurance Runs™ by UTMB®",
    "start_date": "2027-04-22",
    "end_date": "2027-04-25",
    "page_url": "https://yarisradari.com/yaris/the-canyons-endurance-runs-by-utmb",
@@ -3703,10 +3493,9 @@
    "end_date": "2027-04-25",
    "page_url": "https://yarisradari.com/yaris/babadag-ultra-trail",
    "distances_km": [
-    56.0,
+    54.0,
     30.0,
-    26.0,
-    15.0,
+    16.0,
     14.0,
     5.0
    ]
@@ -3735,6 +3524,31 @@
    ]
   },
   {
+   "slug": "marmaris-ultra-trail",
+   "name": "Marmaris Ultra Trail",
+   "start_date": "2027-04-23",
+   "end_date": "2027-04-25",
+   "page_url": "https://yarisradari.com/yaris/marmaris-ultra-trail",
+   "distances_km": [
+    106.0,
+    77.0,
+    48.0,
+    30.0,
+    16.0,
+    5.0
+   ]
+  },
+  {
+   "slug": "hyrox-london-olympia",
+   "name": "HYROX London Olympia",
+   "start_date": "2027-04-24",
+   "end_date": "2027-05-02",
+   "page_url": "https://yarisradari.com/yaris/hyrox-london-olympia",
+   "distances_km": [
+    8.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-venice-jesolo",
    "name": "IRONMAN 70.3 Venice-Jesolo",
    "start_date": "2027-04-24",
@@ -3752,21 +3566,6 @@
    "page_url": "https://yarisradari.com/yaris/ironman-texas",
    "distances_km": [
     226.3
-   ]
-  },
-  {
-   "slug": "marmaris-ultra-trail",
-   "name": "Marmaris Ultra Trail",
-   "start_date": "2027-04-24",
-   "end_date": "2027-04-25",
-   "page_url": "https://yarisradari.com/yaris/marmaris-ultra-trail",
-   "distances_km": [
-    106.0,
-    77.0,
-    48.0,
-    30.0,
-    16.0,
-    5.0
    ]
   },
   {
@@ -3798,6 +3597,17 @@
    "page_url": "https://yarisradari.com/yaris/londra-maratonu",
    "distances_km": [
     42.0
+   ]
+  },
+  {
+   "slug": "marmarun",
+   "name": "MarmaRun",
+   "start_date": "2027-04-25",
+   "end_date": "2027-04-25",
+   "page_url": "https://yarisradari.com/yaris/marmarun",
+   "distances_km": [
+    10.0,
+    5.0
    ]
   },
   {
@@ -3853,6 +3663,16 @@
    ]
   },
   {
+   "slug": "fast5-bebek10k",
+   "name": "Fast5 Bebek10K",
+   "start_date": "2027-05-02",
+   "end_date": "2027-05-02",
+   "page_url": "https://yarisradari.com/yaris/fast5-bebek10k",
+   "distances_km": [
+    10.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-western-sydney",
    "name": "IRONMAN 70.3 Western Sydney",
    "start_date": "2027-05-02",
@@ -3863,6 +3683,26 @@
    ]
   },
   {
+   "slug": "kremna-sky-run",
+   "name": "Kremna Sky Run",
+   "start_date": "2027-05-02",
+   "end_date": "2027-05-02",
+   "page_url": "https://yarisradari.com/yaris/kremna-sky-run",
+   "distances_km": [
+    20.0,
+    10.0,
+    5.0
+   ]
+  },
+  {
+   "slug": "one-run-istanbul",
+   "name": "One Run İstanbul",
+   "start_date": "2027-05-02",
+   "end_date": "2027-05-02",
+   "page_url": "https://yarisradari.com/yaris/one-run-istanbul",
+   "distances_km": []
+  },
+  {
    "slug": "run-atakule",
    "name": "Run Atakule",
    "start_date": "2027-05-02",
@@ -3871,6 +3711,14 @@
    "distances_km": [
     1.6
    ]
+  },
+  {
+   "slug": "teos-trail",
+   "name": "Teos Trail",
+   "start_date": "2027-05-02",
+   "end_date": "2027-05-02",
+   "page_url": "https://yarisradari.com/yaris/teos-trail",
+   "distances_km": []
   },
   {
    "slug": "troya-maratonu",
@@ -3886,11 +3734,29 @@
    ]
   },
   {
+   "slug": "fast5-night-run-belgrad-forest-ii",
+   "name": "Fast5 Night Run Belgrad Forest II",
+   "start_date": "2027-05-07",
+   "end_date": "2027-05-07",
+   "page_url": "https://yarisradari.com/yaris/fast5-night-run-belgrad-forest-ii",
+   "distances_km": []
+  },
+  {
    "slug": "hyrox-krakow",
    "name": "HYROX Kraków",
    "start_date": "2027-05-07",
    "end_date": "2027-05-09",
    "page_url": "https://yarisradari.com/yaris/hyrox-krakow",
+   "distances_km": [
+    8.0
+   ]
+  },
+  {
+   "slug": "hyrox-minneapolis",
+   "name": "HYROX Minneapolis",
+   "start_date": "2027-05-07",
+   "end_date": "2027-05-09",
+   "page_url": "https://yarisradari.com/yaris/hyrox-minneapolis",
    "distances_km": [
     8.0
    ]
@@ -3989,6 +3855,17 @@
    ]
   },
   {
+   "slug": "giresun-yari-maratonu",
+   "name": "Giresun Yarı Maratonu",
+   "start_date": "2027-05-09",
+   "end_date": "2027-05-09",
+   "page_url": "https://yarisradari.com/yaris/giresun-yari-maratonu",
+   "distances_km": [
+    21.0,
+    10.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-da-nang",
    "name": "IRONMAN 70.3 Da Nang",
    "start_date": "2027-05-09",
@@ -4009,11 +3886,46 @@
    ]
   },
   {
+   "slug": "mesopotamia-marathon",
+   "name": "Mesopotamia Marathon",
+   "start_date": "2027-05-09",
+   "end_date": "2027-05-09",
+   "page_url": "https://yarisradari.com/yaris/mesopotamia-marathon",
+   "distances_km": [
+    42.0,
+    21.0,
+    10.0,
+    5.0
+   ]
+  },
+  {
+   "slug": "salomon-cesme-yari-maratonu",
+   "name": "Salomon Çeşme Yarı Maratonu",
+   "start_date": "2027-05-09",
+   "end_date": "2027-05-09",
+   "page_url": "https://yarisradari.com/yaris/salomon-cesme-yari-maratonu",
+   "distances_km": [
+    21.1,
+    10.0,
+    5.0
+   ]
+  },
+  {
    "slug": "uluslararasi-runkara-yari-maratonu",
    "name": "Uluslararası Runkara Yarı Maratonu",
    "start_date": "2027-05-09",
    "end_date": "2027-05-09",
    "page_url": "https://yarisradari.com/yaris/uluslararasi-runkara-yari-maratonu",
+   "distances_km": [
+    10.0
+   ]
+  },
+  {
+   "slug": "wings-for-life-world-run",
+   "name": "Wings For Life World Run",
+   "start_date": "2027-05-09",
+   "end_date": "2027-05-09",
+   "page_url": "https://yarisradari.com/yaris/wings-for-life-world-run",
    "distances_km": []
   },
   {
@@ -4185,6 +4097,27 @@
    ]
   },
   {
+   "slug": "cape-town-maratonu",
+   "name": "Cape Town Maratonu",
+   "start_date": "2027-05-23",
+   "end_date": "2027-05-23",
+   "page_url": "https://yarisradari.com/yaris/cape-town-maratonu",
+   "distances_km": [
+    42.0
+   ]
+  },
+  {
+   "slug": "fast5-izmir",
+   "name": "Fast5 İzmir",
+   "start_date": "2027-05-23",
+   "end_date": "2027-05-23",
+   "page_url": "https://yarisradari.com/yaris/fast5-izmir",
+   "distances_km": [
+    10.0,
+    5.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-aix-en-provence",
    "name": "IRONMAN 70.3 Aix-en-Provence",
    "start_date": "2027-05-23",
@@ -4295,6 +4228,22 @@
    ]
   },
   {
+   "slug": "smyrna-night-run",
+   "name": "Smyrna Night Run",
+   "start_date": "2027-05-29",
+   "end_date": "2027-05-29",
+   "page_url": "https://yarisradari.com/yaris/smyrna-night-run",
+   "distances_km": []
+  },
+  {
+   "slug": "cadde-21k",
+   "name": "Cadde 21K",
+   "start_date": "2027-05-30",
+   "end_date": "2027-05-30",
+   "page_url": "https://yarisradari.com/yaris/cadde-21k",
+   "distances_km": []
+  },
+  {
    "slug": "ironman-70-3-alghero",
    "name": "IRONMAN 70.3 Alghero",
    "start_date": "2027-05-30",
@@ -4328,6 +4277,30 @@
    ]
   },
   {
+   "slug": "phokaia-yari-maratonu",
+   "name": "Phokaia Yarı Maratonu",
+   "start_date": "2027-05-30",
+   "end_date": "2027-05-30",
+   "page_url": "https://yarisradari.com/yaris/phokaia-yari-maratonu",
+   "distances_km": []
+  },
+  {
+   "slug": "sandras-ultra-trail",
+   "name": "Sandras Ultra Trail",
+   "start_date": "2027-06-04",
+   "end_date": "2027-06-06",
+   "page_url": "https://yarisradari.com/yaris/sandras-ultra-trail",
+   "distances_km": [
+    70.0,
+    50.0,
+    40.0,
+    25.0,
+    21.0,
+    10.0,
+    5.0
+   ]
+  },
+  {
    "slug": "ultra-trail-chattanooga-by-utmb",
    "name": "Ultra Trail Chattanooga by UTMB",
    "start_date": "2027-06-04",
@@ -4357,20 +4330,6 @@
     44.0,
     28.0,
     12.0
-   ]
-  },
-  {
-   "slug": "sandras-ultra-trail",
-   "name": "Sandras Ultra Trail",
-   "start_date": "2027-06-05",
-   "end_date": "2027-06-05",
-   "page_url": "https://yarisradari.com/yaris/sandras-ultra-trail",
-   "distances_km": [
-    70.0,
-    40.0,
-    21.0,
-    10.0,
-    5.0
    ]
   },
   {
@@ -4446,6 +4405,17 @@
    ]
   },
   {
+   "slug": "istanbul-u-kosuyorum-asya-etabi-uskudar",
+   "name": "İstanbul’u Koşuyorum Asya Etabı – Üsküdar",
+   "start_date": "2027-06-06",
+   "end_date": "2027-06-06",
+   "page_url": "https://yarisradari.com/yaris/istanbul-u-kosuyorum-asya-etabi-uskudar",
+   "distances_km": [
+    10.0,
+    5.0
+   ]
+  },
+  {
    "slug": "l-etape-marmaris-by-tour-de-france",
    "name": "L'Etape Marmaris by Tour de France",
    "start_date": "2027-06-06",
@@ -4489,7 +4459,7 @@
    "slug": "doca-tirilye-ultra",
    "name": "Doca Tirilye Ultra",
    "start_date": "2027-06-12",
-   "end_date": null,
+   "end_date": "2027-06-12",
    "page_url": "https://yarisradari.com/yaris/doca-tirilye-ultra",
    "distances_km": [
     60.0,
@@ -4522,6 +4492,16 @@
    ]
   },
   {
+   "slug": "comrades-maratonu",
+   "name": "Comrades Maratonu",
+   "start_date": "2027-06-13",
+   "end_date": "2027-06-13",
+   "page_url": "https://yarisradari.com/yaris/comrades-maratonu",
+   "distances_km": [
+    91.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-cairns",
    "name": "IRONMAN 70.3 Cairns",
    "start_date": "2027-06-13",
@@ -4547,6 +4527,16 @@
    "start_date": "2027-06-13",
    "end_date": "2027-06-13",
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-eagleman",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
+   "slug": "ironman-70-3-goseong",
+   "name": "IRONMAN 70.3 Goseong",
+   "start_date": "2027-06-13",
+   "end_date": "2027-06-13",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-goseong",
    "distances_km": [
     113.1
    ]
@@ -4739,6 +4729,37 @@
    ]
   },
   {
+   "slug": "amanos-ultra-trail",
+   "name": "Amanos Ultra Trail",
+   "start_date": "2027-06-26",
+   "end_date": "2027-06-26",
+   "page_url": "https://yarisradari.com/yaris/amanos-ultra-trail",
+   "distances_km": [
+    50.0,
+    27.0,
+    16.0,
+    5.0
+   ]
+  },
+  {
+   "slug": "western-states-100",
+   "name": "Western States 100",
+   "start_date": "2027-06-26",
+   "end_date": "2027-06-27",
+   "page_url": "https://yarisradari.com/yaris/western-states-100",
+   "distances_km": [
+    160.9
+   ]
+  },
+  {
+   "slug": "baskent-yari-maratonu",
+   "name": "Başkent Yarı Maratonu",
+   "start_date": "2027-06-27",
+   "end_date": "2027-06-27",
+   "page_url": "https://yarisradari.com/yaris/baskent-yari-maratonu",
+   "distances_km": []
+  },
+  {
    "slug": "ironman-70-3-coeur-d-alene",
    "name": "IRONMAN 70.3 Coeur d'Alene",
    "start_date": "2027-06-27",
@@ -4779,6 +4800,20 @@
    ]
   },
   {
+   "slug": "stubai-ultra-trail-by-utmb",
+   "name": "Stubai Ultra Trail by UTMB",
+   "start_date": "2027-07-02",
+   "end_date": "2027-07-03",
+   "page_url": "https://yarisradari.com/yaris/stubai-ultra-trail-by-utmb",
+   "distances_km": [
+    100.0,
+    57.0,
+    31.0,
+    23.0,
+    14.0
+   ]
+  },
+  {
    "slug": "2-gece-maratonu",
    "name": "2. Gece Maratonu",
    "start_date": "2027-07-03",
@@ -4798,14 +4833,6 @@
     13.0,
     5.0
    ]
-  },
-  {
-   "slug": "runtostars",
-   "name": "Runtostars",
-   "start_date": "2027-07-03",
-   "end_date": "2027-07-03",
-   "page_url": "https://yarisradari.com/yaris/runtostars",
-   "distances_km": []
   },
   {
    "slug": "ironman-switzerland-thun",
@@ -4848,6 +4875,21 @@
    ]
   },
   {
+   "slug": "paznaun-ischgl-ultra-trail-by-utmb",
+   "name": "Paznaun Ischgl Ultra Trail by UTMB",
+   "start_date": "2027-07-09",
+   "end_date": "2027-07-10",
+   "page_url": "https://yarisradari.com/yaris/paznaun-ischgl-ultra-trail-by-utmb",
+   "distances_km": [
+    100.0,
+    85.0,
+    50.0,
+    30.0,
+    20.0,
+    10.0
+   ]
+  },
+  {
    "slug": "trail-verbier-st-bernard-by-utmb",
    "name": "Trail Verbier St Bernard by UTMB",
    "start_date": "2027-07-09",
@@ -4870,6 +4912,7 @@
     45.0,
     27.0,
     16.0,
+    7.0,
     5.0
    ]
   },
@@ -5000,25 +5043,12 @@
    "end_date": "2027-07-18",
    "page_url": "https://yarisradari.com/yaris/uludag-premium-ultra-trail-2027",
    "distances_km": [
-    73.0,
-    44.0,
-    30.0,
-    16.0,
-    6.0
-   ]
-  },
-  {
-   "slug": "uludag-premium-ultra-trail-bursa",
-   "name": "Uludağ Premium Ultra Trail",
-   "start_date": "2027-07-17",
-   "end_date": "2027-07-17",
-   "page_url": "https://yarisradari.com/yaris/uludag-premium-ultra-trail-bursa",
-   "distances_km": [
-    70.0,
-    42.0,
-    30.0,
-    16.0,
-    6.0
+    100.2,
+    69.6,
+    44.1,
+    30.2,
+    15.2,
+    5.9
    ]
   },
   {
@@ -5087,6 +5117,16 @@
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-boise",
    "distances_km": [
     113.1
+   ]
+  },
+  {
+   "slug": "evden-bi-kosu-iznik",
+   "name": "Evden Bi Koşu İznik",
+   "start_date": "2027-07-25",
+   "end_date": "2027-07-25",
+   "page_url": "https://yarisradari.com/yaris/evden-bi-kosu-iznik",
+   "distances_km": [
+    10.0
    ]
   },
   {
@@ -5245,6 +5285,39 @@
    ]
   },
   {
+   "slug": "uluslararasi-eskisehir-yari-maratonu-ve-spor-festivali",
+   "name": "Uluslararası Eskişehir Yarı Maratonu Ve Spor Festivali",
+   "start_date": "2027-08-08",
+   "end_date": "2027-08-08",
+   "page_url": "https://yarisradari.com/yaris/uluslararasi-eskisehir-yari-maratonu-ve-spor-festivali",
+   "distances_km": []
+  },
+  {
+   "slug": "borealys-mont-tremblant-by-utmb",
+   "name": "Boréalys Mont-Tremblant by UTMB",
+   "start_date": "2027-08-12",
+   "end_date": "2027-08-15",
+   "page_url": "https://yarisradari.com/yaris/borealys-mont-tremblant-by-utmb",
+   "distances_km": [
+    128.0,
+    81.0,
+    46.4,
+    26.6,
+    14.5,
+    5.8
+   ]
+  },
+  {
+   "slug": "ironman-70-3-hradec-kralove",
+   "name": "IRONMAN 70.3 Hradec Králové",
+   "start_date": "2027-08-15",
+   "end_date": "2027-08-15",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-hradec-kralove",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
    "slug": "ironman-leeds",
    "name": "IRONMAN Leeds",
    "start_date": "2027-08-15",
@@ -5282,6 +5355,21 @@
    "page_url": "https://yarisradari.com/yaris/ironman-kalmar-sweden",
    "distances_km": [
     226.3
+   ]
+  },
+  {
+   "slug": "hoka-utmb-mont-blanc",
+   "name": "HOKA UTMB Mont-Blanc",
+   "start_date": "2027-08-22",
+   "end_date": "2027-08-28",
+   "page_url": "https://yarisradari.com/yaris/hoka-utmb-mont-blanc",
+   "distances_km": [
+    174.0,
+    145.0,
+    101.0,
+    60.0,
+    40.0,
+    15.0
    ]
   },
   {
@@ -5345,6 +5433,28 @@
    ]
   },
   {
+   "slug": "summer-run-istanbul",
+   "name": "Summer Run İstanbul",
+   "start_date": "2027-08-29",
+   "end_date": "2027-08-29",
+   "page_url": "https://yarisradari.com/yaris/summer-run-istanbul",
+   "distances_km": [
+    21.0975,
+    10.0,
+    5.0
+   ]
+  },
+  {
+   "slug": "sydney-maratonu",
+   "name": "Sydney Maratonu",
+   "start_date": "2027-08-29",
+   "end_date": "2027-08-29",
+   "page_url": "https://yarisradari.com/yaris/sydney-maratonu",
+   "distances_km": [
+    42.0
+   ]
+  },
+  {
    "slug": "istanbul-ultra",
    "name": "Merrell İstanbul Ultra",
    "start_date": "2027-09-04",
@@ -5397,6 +5507,16 @@
    ]
   },
   {
+   "slug": "ironman-70-3-maastricht-limburg",
+   "name": "IRONMAN 70.3 Maastricht-Limburg",
+   "start_date": "2027-09-05",
+   "end_date": "2027-09-05",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-maastricht-limburg",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
    "slug": "ironman-belgium-knokke-heist",
    "name": "IRONMAN Belgium Knokke-Heist",
    "start_date": "2027-09-05",
@@ -5440,6 +5560,27 @@
    "start_date": "2027-09-11",
    "end_date": "2027-09-11",
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-wisconsin",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
+   "slug": "summer-run-bozcaada",
+   "name": "Summer Run Bozcaada",
+   "start_date": "2027-09-11",
+   "end_date": "2027-09-11",
+   "page_url": "https://yarisradari.com/yaris/summer-run-bozcaada",
+   "distances_km": [
+    10.0,
+    5.0
+   ]
+  },
+  {
+   "slug": "ironman-70-3-belgrade",
+   "name": "IRONMAN 70.3 Belgrade",
+   "start_date": "2027-09-12",
+   "end_date": "2027-09-12",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-belgrade",
    "distances_km": [
     113.1
    ]
@@ -5525,20 +5666,9 @@
    ]
   },
   {
-   "slug": "snowbasin-by-utmb",
-   "name": "Snowbasin by UTMB",
-   "start_date": "2027-09-16",
-   "end_date": "2027-09-18",
-   "page_url": "https://yarisradari.com/yaris/snowbasin-by-utmb",
-   "distances_km": [
-    59.0,
-    29.0
-   ]
-  },
-  {
    "slug": "julian-alps-trail-run-by-utmb",
    "name": "Julian Alps Trail Run by UTMB",
-   "start_date": "2027-09-17",
+   "start_date": "2027-09-16",
    "end_date": "2027-09-19",
    "page_url": "https://yarisradari.com/yaris/julian-alps-trail-run-by-utmb",
    "distances_km": [
@@ -5548,6 +5678,18 @@
     25.0,
     17.0,
     11.0
+   ]
+  },
+  {
+   "slug": "snowbasin-by-utmb",
+   "name": "Snowbasin by UTMB",
+   "start_date": "2027-09-16",
+   "end_date": "2027-09-18",
+   "page_url": "https://yarisradari.com/yaris/snowbasin-by-utmb",
+   "distances_km": [
+    100.0,
+    50.0,
+    29.0
    ]
   },
   {
@@ -5582,6 +5724,18 @@
    "page_url": "https://yarisradari.com/yaris/ironman-maryland",
    "distances_km": [
     226.3
+   ]
+  },
+  {
+   "slug": "ayvalik-yari-maratonu",
+   "name": "Ayvalık Yarı Maratonu",
+   "start_date": "2027-09-19",
+   "end_date": "2027-09-19",
+   "page_url": "https://yarisradari.com/yaris/ayvalik-yari-maratonu",
+   "distances_km": [
+    21.0,
+    10.0,
+    5.0
    ]
   },
   {
@@ -5654,6 +5808,28 @@
    ]
   },
   {
+   "slug": "berlin-maratonu",
+   "name": "Berlin Maratonu",
+   "start_date": "2027-09-26",
+   "end_date": "2027-09-26",
+   "page_url": "https://yarisradari.com/yaris/berlin-maratonu",
+   "distances_km": [
+    42.0
+   ]
+  },
+  {
+   "slug": "buyukada-yari-maratonu",
+   "name": "Decathlon Büyükada Yarı Maratonu 2026",
+   "start_date": "2027-09-26",
+   "end_date": "2027-09-26",
+   "page_url": "https://yarisradari.com/yaris/buyukada-yari-maratonu",
+   "distances_km": [
+    21.0,
+    10.0,
+    5.0
+   ]
+  },
+  {
    "slug": "eker-i-run-yol-kosusu",
    "name": "Eker I Run Koşusu",
    "start_date": "2027-09-26",
@@ -5719,6 +5895,26 @@
    ]
   },
   {
+   "slug": "urla-da-biriz-sosyal-sorumluluk-kosusu-izmir",
+   "name": "Urla’da BirİZ Sosyal Sorumluluk Koşusu",
+   "start_date": "2027-09-26",
+   "end_date": "2027-09-26",
+   "page_url": "https://yarisradari.com/yaris/urla-da-biriz-sosyal-sorumluluk-kosusu-izmir",
+   "distances_km": []
+  },
+  {
+   "slug": "bodrum-yari-maratonu",
+   "name": "Bodrum Yarı Maratonu",
+   "start_date": "2027-10-01",
+   "end_date": "2027-10-03",
+   "page_url": "https://yarisradari.com/yaris/bodrum-yari-maratonu",
+   "distances_km": [
+    21.0,
+    10.0,
+    5.0
+   ]
+  },
+  {
    "slug": "beypazari-ultra-trail",
    "name": "Beypazarı Ultra Trail",
    "start_date": "2027-10-02",
@@ -5732,18 +5928,6 @@
    ]
   },
   {
-   "slug": "bodrum-yari-maratonu",
-   "name": "Bodrum Yarı Maratonu",
-   "start_date": "2027-10-03",
-   "end_date": "2027-10-03",
-   "page_url": "https://yarisradari.com/yaris/bodrum-yari-maratonu",
-   "distances_km": [
-    21.0,
-    10.0,
-    5.0
-   ]
-  },
-  {
    "slug": "ironman-calella-barcelona",
    "name": "IRONMAN Calella-Barcelona",
    "start_date": "2027-10-03",
@@ -5751,6 +5935,16 @@
    "page_url": "https://yarisradari.com/yaris/ironman-calella-barcelona",
    "distances_km": [
     226.3
+   ]
+  },
+  {
+   "slug": "istanbul-u-kosuyorum-avrupa-etabi-yenikapi",
+   "name": "İstanbul’u Koşuyorum Avrupa Etabı – Yenikapı",
+   "start_date": "2027-10-03",
+   "end_date": "2027-10-03",
+   "page_url": "https://yarisradari.com/yaris/istanbul-u-kosuyorum-avrupa-etabi-yenikapi",
+   "distances_km": [
+    10.0
    ]
   },
   {
@@ -5775,6 +5969,51 @@
    ]
   },
   {
+   "slug": "chicago-maratonu",
+   "name": "Chicago Maratonu",
+   "start_date": "2027-10-10",
+   "end_date": "2027-10-10",
+   "page_url": "https://yarisradari.com/yaris/chicago-maratonu",
+   "distances_km": [
+    42.0
+   ]
+  },
+  {
+   "slug": "uluslararasi-corlu-yari-maratonu",
+   "name": "Uluslararası Çorlu Yarı Maratonu",
+   "start_date": "2027-10-10",
+   "end_date": "2027-10-10",
+   "page_url": "https://yarisradari.com/yaris/uluslararasi-corlu-yari-maratonu",
+   "distances_km": [
+    21.0,
+    10.0
+   ]
+  },
+  {
+   "slug": "anadolu-yari-maratonu",
+   "name": "Anadolu Yarı Maratonu",
+   "start_date": "2027-10-11",
+   "end_date": "2027-10-11",
+   "page_url": "https://yarisradari.com/yaris/anadolu-yari-maratonu",
+   "distances_km": [
+    21.0,
+    10.0
+   ]
+  },
+  {
+   "slug": "baie-du-mont-saint-michel-by-utmb",
+   "name": "Baie du Mont-Saint-Michel by UTMB",
+   "start_date": "2027-10-14",
+   "end_date": "2027-10-17",
+   "page_url": "https://yarisradari.com/yaris/baie-du-mont-saint-michel-by-utmb",
+   "distances_km": [
+    153.0,
+    111.0,
+    50.0,
+    25.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-north-carolina",
    "name": "IRONMAN 70.3 North Carolina",
    "start_date": "2027-10-16",
@@ -5782,6 +6021,16 @@
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-north-carolina",
    "distances_km": [
     113.1
+   ]
+  },
+  {
+   "slug": "bosphorun-quarter-marathon-bebek",
+   "name": "Bosphorun Quarter Marathon Bebek",
+   "start_date": "2027-10-17",
+   "end_date": "2027-10-17",
+   "page_url": "https://yarisradari.com/yaris/bosphorun-quarter-marathon-bebek",
+   "distances_km": [
+    10.5
    ]
   },
   {
@@ -5845,6 +6094,16 @@
    ]
   },
   {
+   "slug": "ironman-70-3-agadir",
+   "name": "IRONMAN 70.3 Agadir",
+   "start_date": "2027-10-24",
+   "end_date": "2027-10-24",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-agadir",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
    "slug": "ironman-70-3-florianopolis",
    "name": "IRONMAN 70.3 Florianopolis",
    "start_date": "2027-10-24",
@@ -5865,6 +6124,18 @@
    ]
   },
   {
+   "slug": "lykos-yari-maratonu-ve-cumhuriyet-halk-kosusu",
+   "name": "Lykos Yarı Maratonu",
+   "start_date": "2027-10-24",
+   "end_date": "2027-10-24",
+   "page_url": "https://yarisradari.com/yaris/lykos-yari-maratonu-ve-cumhuriyet-halk-kosusu",
+   "distances_km": [
+    21.1,
+    10.1,
+    5.6
+   ]
+  },
+  {
    "slug": "sinop-egitim-vakfi-sinop-yari-maratonu",
    "name": "Sinop Eğitim Vakfı Sinop Yarı Maratonu",
    "start_date": "2027-10-24",
@@ -5874,6 +6145,38 @@
     21.0,
     10.0,
     5.0
+   ]
+  },
+  {
+   "slug": "fethiye-ultra",
+   "name": "8. Fethiye Ultra",
+   "start_date": "2027-10-31",
+   "end_date": "2027-10-31",
+   "page_url": "https://yarisradari.com/yaris/fethiye-ultra",
+   "distances_km": [
+    50.0,
+    25.0,
+    10.0
+   ]
+  },
+  {
+   "slug": "frankfurt-maratonu",
+   "name": "Frankfurt Maratonu",
+   "start_date": "2027-10-31",
+   "end_date": "2027-10-31",
+   "page_url": "https://yarisradari.com/yaris/frankfurt-maratonu",
+   "distances_km": [
+    42.0
+   ]
+  },
+  {
+   "slug": "ironman-70-3-costa-navarino-peloponnese-greece",
+   "name": "IRONMAN 70.3 Costa Navarino, Peloponnese, Greece",
+   "start_date": "2027-10-31",
+   "end_date": "2027-10-31",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-costa-navarino-peloponnese-greece",
+   "distances_km": [
+    113.1
    ]
   },
   {
@@ -5887,6 +6190,118 @@
    ]
   },
   {
+   "slug": "kullamannen-by-utmb",
+   "name": "Kullamannen by UTMB",
+   "start_date": "2027-11-05",
+   "end_date": "2027-11-06",
+   "page_url": "https://yarisradari.com/yaris/kullamannen-by-utmb",
+   "distances_km": [
+    168.0,
+    108.0,
+    53.0,
+    22.0
+   ]
+  },
+  {
+   "slug": "ironman-florida",
+   "name": "IRONMAN Florida",
+   "start_date": "2027-11-06",
+   "end_date": "2027-11-06",
+   "page_url": "https://yarisradari.com/yaris/ironman-florida",
+   "distances_km": [
+    226.3
+   ]
+  },
+  {
+   "slug": "ata-dan-ana-ya-saygi-kosusu",
+   "name": "Ata'dan Ana'ya Saygı Koşusu",
+   "start_date": "2027-11-07",
+   "end_date": "2027-11-07",
+   "page_url": "https://yarisradari.com/yaris/ata-dan-ana-ya-saygi-kosusu",
+   "distances_km": [
+    4.0
+   ]
+  },
+  {
+   "slug": "ironman-70-3-melbourne",
+   "name": "IRONMAN 70.3 Melbourne",
+   "start_date": "2027-11-07",
+   "end_date": "2027-11-07",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-melbourne",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
+   "slug": "istanbul-maratonu",
+   "name": "İstanbul Maratonu",
+   "start_date": "2027-11-07",
+   "end_date": "2027-11-07",
+   "page_url": "https://yarisradari.com/yaris/istanbul-maratonu",
+   "distances_km": [
+    42.0,
+    15.5
+   ]
+  },
+  {
+   "slug": "antalya-canyon-ultra",
+   "name": "Antalya Canyon Ultra",
+   "start_date": "2027-11-13",
+   "end_date": "2027-11-14",
+   "page_url": "https://yarisradari.com/yaris/antalya-canyon-ultra",
+   "distances_km": [
+    70.0,
+    45.0,
+    36.3,
+    22.0,
+    13.0,
+    7.0
+   ]
+  },
+  {
+   "slug": "ironman-70-3-langkawi",
+   "name": "IRONMAN 70.3 Langkawi",
+   "start_date": "2027-11-13",
+   "end_date": "2027-11-13",
+   "page_url": "https://yarisradari.com/yaris/ironman-70-3-langkawi",
+   "distances_km": [
+    113.1
+   ]
+  },
+  {
+   "slug": "ironman-malaysia",
+   "name": "IRONMAN Malaysia",
+   "start_date": "2027-11-13",
+   "end_date": "2027-11-13",
+   "page_url": "https://yarisradari.com/yaris/ironman-malaysia",
+   "distances_km": [
+    226.3
+   ]
+  },
+  {
+   "slug": "latmos-ultra",
+   "name": "Latmos Ultra Maratonu",
+   "start_date": "2027-11-13",
+   "end_date": "2027-11-13",
+   "page_url": "https://yarisradari.com/yaris/latmos-ultra",
+   "distances_km": [
+    45.0,
+    26.0,
+    17.0,
+    8.0
+   ]
+  },
+  {
+   "slug": "fast5-216-uskudar",
+   "name": "Fast5 216 – Üsküdar",
+   "start_date": "2027-11-14",
+   "end_date": "2027-11-14",
+   "page_url": "https://yarisradari.com/yaris/fast5-216-uskudar",
+   "distances_km": [
+    5.0
+   ]
+  },
+  {
    "slug": "ironman-70-3-waco",
    "name": "IRONMAN 70.3 Waco",
    "start_date": "2027-11-14",
@@ -5894,6 +6309,31 @@
    "page_url": "https://yarisradari.com/yaris/ironman-70-3-waco",
    "distances_km": [
     113.1
+   ]
+  },
+  {
+   "slug": "patagonia-bariloche-by-utmb",
+   "name": "Patagonia BARILOCHE by UTMB",
+   "start_date": "2027-11-17",
+   "end_date": "2027-11-22",
+   "page_url": "https://yarisradari.com/yaris/patagonia-bariloche-by-utmb",
+   "distances_km": [
+    131.0,
+    91.0,
+    57.5,
+    35.0,
+    22.0,
+    12.7
+   ]
+  },
+  {
+   "slug": "ironman-cozumel",
+   "name": "IRONMAN Cozumel",
+   "start_date": "2027-11-21",
+   "end_date": "2027-11-21",
+   "page_url": "https://yarisradari.com/yaris/ironman-cozumel",
+   "distances_km": [
+    226.3
    ]
   }
  ]
